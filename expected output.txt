@@ -1,0 +1,50 @@
+===== SUPERMARKET BILLING SYSTEM =====
+
+1. Display Products
+2. Add Item to Cart
+3. Generate Bill
+4. Exit
+
+Enter your choice: 1
+
+--- PRODUCT CATALOG ---
+Code    Name    Price   Stock
+101     Rice    60.00   50
+102     Sugar   45.00   40
+103     Oil     150.00  30
+104     Wheat   40.00   60
+105     Milk    30.00   50
+
+Enter your choice: 2
+
+Enter product code: 101
+Enter quantity: 5
+Item added to cart successfully!
+
+Enter your choice: 2
+
+Enter product code: 103
+Enter quantity: 4
+Item added to cart successfully!
+
+Enter your choice: 3
+
+===== CUSTOMER RECEIPT =====
+
+Code    Name    Qty     Total
+101     Rice    5       300.00
+103     Oil     4       600.00
+
+Subtotal       : Rs. 900.00
+Discount       : Rs. 45.00
+Tax (5%)       : Rs. 42.75
+Final Payable  : Rs. 897.75
+
+Confirm Checkout? (Y/N): Y
+
+Checkout successful!
+Thank you for shopping!
+
+Enter your choice: 4
+
+Thank you!
